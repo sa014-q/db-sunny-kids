@@ -1,0 +1,17 @@
+{
+  "name": "kindergarten-app",
+  "version": "1.0.0",
+  "description": "Web UI for the kindergarten_db MySQL database (login with MySQL accounts, role-based pages)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.27.0"
+  }
+}
